@@ -1,9 +1,12 @@
 # blob loss: instance imbalance aware loss functions for semantic segmentation
 <img width="1408" alt="Screenshot 2023-02-14 at 00 05 30" src="https://user-images.githubusercontent.com/7048826/218594471-04e4e64a-647c-47f4-9927-0f4936c61987.png">
 
+> [!NOTE]  
+> blob loss is designed to increase detection of underrepresented (instance imbalanced) instances. We see many papers claiming superiority by reporting higher voxel- or pixel-wise Dice scores. Better metrics to look at are panoptic metrics, c.f. the evaluation section below.
+> 
 
 ## example implementation - computation time
-note that this example implementation is not optimized for computation time.
+Note that this example implementation is not optimized for computation time.
 We would love to see your more efficient implementation!
 
 ## manuscript
@@ -32,5 +35,8 @@ Please cite blob loss when using it:
 }
 ```
 
-## evaluation
-HINT: Our new project [panoptica](https://github.com/BrainLesion/panoptica) might be helpful in evaluating your multi-instance segmentation problem.
+## instance-wise evaluation evaluation
+> [!NOTE]  
+> Our [panoptica](https://github.com/BrainLesion/panoptica) project might be helpful in evaluating your multi-instance segmentation problem.
+> Also have a look at our recent manuscripts: https://arxiv.org/pdf/2605.31094 and https://arxiv.org/pdf/2611.27913
+> 
